@@ -7,8 +7,7 @@ on every pose before the platform tries to reach it. A simulated controller
 stands in for the hardware, so everything builds, runs and is tested on an
 ordinary laptop.
 
-Project write-up: **[Steering a Six-Legged Platform to Simulate Drone Motion](TODO-WEBSITE-URL/posts/post_14/)**
-<!-- TODO: replace TODO-WEBSITE-URL once the portfolio site is live. -->
+Project write-up: **[Steering a Six-Legged Platform to Simulate Drone Motion](https://andresgaona7.github.io/posts/post_14/)**
 
 ## Where this comes from
 
